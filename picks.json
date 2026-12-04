@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T09:08:21.357254+00:00",
+ "as_of": "2026-12-04T13:36:06.276042+00:00",
  "lines": [
   {
    "game": {
@@ -98,8 +98,8 @@
       "mean": 1.6,
       "line": 1.5,
       "p_over": 0.454,
-      "over": 120,
-      "under": -120
+      "over": 121,
+      "under": -121
      }
     },
     {
@@ -182,7 +182,7 @@
      "tov": {
       "mean": 2.9,
       "line": 2.5,
-      "p_over": 0.525,
+      "p_over": 0.526,
       "over": -111,
       "under": 111
      }
@@ -386,11 +386,11 @@
       "under": -107
      },
      "fg3m": {
-      "mean": 1.53,
+      "mean": 1.54,
       "line": 1.5,
-      "p_over": 0.434,
-      "over": 130,
-      "under": -130
+      "p_over": 0.432,
+      "over": 132,
+      "under": -132
      },
      "pra": {
       "mean": 16.17,
@@ -421,25 +421,25 @@
       "under": -124
      },
      "stl": {
-      "mean": 1.12,
+      "mean": 1.14,
       "line": 0.5,
-      "p_over": 0.645,
-      "over": -182,
-      "under": 182
+      "p_over": 0.648,
+      "over": -184,
+      "under": 184
      },
      "blk": {
       "mean": 0.29,
       "line": 0.5,
-      "p_over": 0.242,
-      "over": 313,
-      "under": -313
+      "p_over": 0.241,
+      "over": 316,
+      "under": -316
      },
      "tov": {
-      "mean": 1.1,
+      "mean": 1.09,
       "line": 0.5,
-      "p_over": 0.646,
-      "over": -183,
-      "under": 183
+      "p_over": 0.641,
+      "over": -179,
+      "under": 179
      }
     },
     {
@@ -464,67 +464,67 @@
       "under": -114
      },
      "ast": {
-      "mean": 3.81,
+      "mean": 3.82,
       "line": 3.5,
-      "p_over": 0.507,
+      "p_over": 0.515,
+      "over": -106,
+      "under": 106
+     },
+     "fg3m": {
+      "mean": 0.77,
+      "line": 0.5,
+      "p_over": 0.508,
       "over": -103,
       "under": 103
      },
-     "fg3m": {
-      "mean": 0.76,
-      "line": 0.5,
-      "p_over": 0.505,
-      "over": -102,
-      "under": 102
-     },
      "pra": {
-      "mean": 16.92,
+      "mean": 16.93,
       "line": 16.5,
-      "p_over": 0.478,
-      "over": 109,
-      "under": -109
+      "p_over": 0.476,
+      "over": 110,
+      "under": -110
      },
      "pr": {
       "mean": 13.11,
       "line": 12.5,
-      "p_over": 0.484,
+      "p_over": 0.483,
       "over": 107,
       "under": -107
      },
      "pa": {
-      "mean": 13.33,
+      "mean": 13.34,
       "line": 12.5,
-      "p_over": 0.498,
-      "over": 101,
-      "under": -101
+      "p_over": 0.494,
+      "over": 103,
+      "under": -103
      },
      "ra": {
-      "mean": 7.4,
+      "mean": 7.41,
       "line": 7.5,
-      "p_over": 0.448,
-      "over": 123,
-      "under": -123
+      "p_over": 0.455,
+      "over": 120,
+      "under": -120
      },
      "stl": {
-      "mean": 0.65,
+      "mean": 0.66,
       "line": 0.5,
-      "p_over": 0.464,
-      "over": 115,
-      "under": -115
+      "p_over": 0.463,
+      "over": 116,
+      "under": -116
      },
      "blk": {
-      "mean": 0.33,
+      "mean": 0.32,
       "line": 0.5,
-      "p_over": 0.269,
-      "over": 271,
-      "under": -271
+      "p_over": 0.273,
+      "over": 266,
+      "under": -266
      },
      "tov": {
       "mean": 1.82,
       "line": 1.5,
-      "p_over": 0.527,
-      "over": -112,
-      "under": 112
+      "p_over": 0.522,
+      "over": -109,
+      "under": 109
      }
     },
     {
@@ -542,74 +542,74 @@
       "under": -104
      },
      "reb": {
-      "mean": 3.47,
+      "mean": 3.48,
       "line": 3.5,
-      "p_over": 0.449,
-      "over": 123,
-      "under": -123
+      "p_over": 0.442,
+      "over": 127,
+      "under": -127
      },
      "ast": {
-      "mean": 2.25,
+      "mean": 2.24,
       "line": 2.5,
       "p_over": 0.389,
       "over": 157,
       "under": -157
      },
      "fg3m": {
-      "mean": 1.9,
+      "mean": 1.91,
       "line": 1.5,
       "p_over": 0.534,
-      "over": -115,
-      "under": 115
+      "over": -114,
+      "under": 114
      },
      "pra": {
       "mean": 18.06,
       "line": 17.5,
-      "p_over": 0.481,
+      "p_over": 0.48,
       "over": 108,
       "under": -108
      },
      "pr": {
       "mean": 15.82,
       "line": 14.5,
-      "p_over": 0.523,
-      "over": -110,
-      "under": 110
+      "p_over": 0.522,
+      "over": -109,
+      "under": 109
      },
      "pa": {
       "mean": 14.59,
       "line": 13.5,
-      "p_over": 0.51,
+      "p_over": 0.509,
       "over": -104,
       "under": 104
      },
      "ra": {
       "mean": 5.72,
       "line": 5.5,
-      "p_over": 0.499,
-      "over": 101,
-      "under": -101
+      "p_over": 0.492,
+      "over": 103,
+      "under": -103
      },
      "stl": {
       "mean": 0.77,
       "line": 0.5,
-      "p_over": 0.516,
-      "over": -107,
-      "under": 107
+      "p_over": 0.515,
+      "over": -106,
+      "under": 106
      },
      "blk": {
       "mean": 0.31,
       "line": 0.5,
-      "p_over": 0.258,
-      "over": 287,
-      "under": -287
+      "p_over": 0.257,
+      "over": 289,
+      "under": -289
      },
      "tov": {
-      "mean": 1.4,
+      "mean": 1.41,
       "line": 1.5,
-      "p_over": 0.399,
-      "over": 151,
-      "under": -151
+      "p_over": 0.405,
+      "over": 147,
+      "under": -147
      }
     },
     {
@@ -629,12 +629,12 @@
      "reb": {
       "mean": 3.4,
       "line": 3.5,
-      "p_over": 0.426,
-      "over": 134,
-      "under": -134
+      "p_over": 0.423,
+      "over": 137,
+      "under": -137
      },
      "ast": {
-      "mean": 1.57,
+      "mean": 1.56,
       "line": 1.5,
       "p_over": 0.458,
       "over": 118,
@@ -643,58 +643,58 @@
      "fg3m": {
       "mean": 0.61,
       "line": 0.5,
-      "p_over": 0.417,
-      "over": 140,
-      "under": -140
+      "p_over": 0.418,
+      "over": 139,
+      "under": -139
      },
      "pra": {
       "mean": 11.48,
       "line": 10.5,
-      "p_over": 0.503,
-      "over": -101,
-      "under": 101
+      "p_over": 0.506,
+      "over": -102,
+      "under": 102
      },
      "pr": {
       "mean": 9.91,
       "line": 8.5,
-      "p_over": 0.535,
+      "p_over": 0.534,
       "over": -115,
       "under": 115
      },
      "pa": {
-      "mean": 8.09,
+      "mean": 8.08,
       "line": 7.5,
-      "p_over": 0.466,
+      "p_over": 0.465,
       "over": 115,
       "under": -115
      },
      "ra": {
-      "mean": 4.97,
+      "mean": 4.96,
       "line": 4.5,
-      "p_over": 0.531,
-      "over": -113,
-      "under": 113
+      "p_over": 0.524,
+      "over": -110,
+      "under": 110
      },
      "stl": {
-      "mean": 0.52,
+      "mean": 0.5,
       "line": 0.5,
-      "p_over": 0.387,
-      "over": 158,
-      "under": -158
+      "p_over": 0.377,
+      "over": 165,
+      "under": -165
      },
      "blk": {
       "mean": 0.33,
       "line": 0.5,
-      "p_over": 0.274,
-      "over": 265,
-      "under": -265
+      "p_over": 0.277,
+      "over": 261,
+      "under": -261
      },
      "tov": {
       "mean": 0.73,
       "line": 0.5,
-      "p_over": 0.503,
-      "over": -101,
-      "under": 101
+      "p_over": 0.492,
+      "over": 103,
+      "under": -103
      }
     },
     {
@@ -712,11 +712,11 @@
       "under": 103
      },
      "reb": {
-      "mean": 2.48,
+      "mean": 2.49,
       "line": 2.5,
-      "p_over": 0.441,
-      "over": 127,
-      "under": -127
+      "p_over": 0.439,
+      "over": 128,
+      "under": -128
      },
      "ast": {
       "mean": 1.42,
@@ -726,60 +726,60 @@
       "under": -144
      },
      "fg3m": {
-      "mean": 1.22,
+      "mean": 1.23,
       "line": 0.5,
-      "p_over": 0.659,
-      "over": -193,
-      "under": 193
+      "p_over": 0.664,
+      "over": -198,
+      "under": 198
      },
      "pra": {
-      "mean": 12.53,
+      "mean": 12.54,
       "line": 11.5,
-      "p_over": 0.507,
+      "p_over": 0.506,
       "over": -103,
       "under": 103
      },
      "pr": {
-      "mean": 11.11,
+      "mean": 11.12,
       "line": 10.5,
-      "p_over": 0.477,
-      "over": 110,
-      "under": -110
+      "p_over": 0.48,
+      "over": 109,
+      "under": -109
      },
      "pa": {
       "mean": 10.05,
       "line": 9.5,
-      "p_over": 0.47,
-      "over": 113,
-      "under": -113
+      "p_over": 0.467,
+      "over": 114,
+      "under": -114
      },
      "ra": {
-      "mean": 3.9,
+      "mean": 3.91,
       "line": 3.5,
-      "p_over": 0.532,
-      "over": -114,
-      "under": 114
+      "p_over": 0.53,
+      "over": -113,
+      "under": 113
      },
      "stl": {
-      "mean": 0.31,
+      "mean": 0.3,
       "line": 0.5,
-      "p_over": 0.258,
-      "over": 287,
-      "under": -287
+      "p_over": 0.255,
+      "over": 292,
+      "under": -292
      },
      "blk": {
       "mean": 0.22,
       "line": 0.5,
-      "p_over": 0.192,
-      "over": 421,
-      "under": -421
+      "p_over": 0.191,
+      "over": 424,
+      "under": -424
      },
      "tov": {
       "mean": 0.81,
       "line": 0.5,
-      "p_over": 0.534,
-      "over": -114,
-      "under": 114
+      "p_over": 0.537,
+      "over": -116,
+      "under": 116
      }
     },
     {
@@ -797,74 +797,74 @@
       "under": 109
      },
      "reb": {
-      "mean": 3.53,
+      "mean": 3.52,
       "line": 3.5,
       "p_over": 0.45,
       "over": 122,
       "under": -122
      },
      "ast": {
-      "mean": 1.33,
+      "mean": 1.37,
       "line": 1.5,
-      "p_over": 0.374,
-      "over": 168,
-      "under": -168
+      "p_over": 0.394,
+      "over": 154,
+      "under": -154
      },
      "fg3m": {
-      "mean": 0.61,
+      "mean": 0.56,
       "line": 0.5,
-      "p_over": 0.414,
-      "over": 141,
-      "under": -141
+      "p_over": 0.381,
+      "over": 162,
+      "under": -162
      },
      "pra": {
-      "mean": 11.74,
+      "mean": 11.76,
       "line": 10.5,
-      "p_over": 0.515,
-      "over": -106,
-      "under": 106
+      "p_over": 0.522,
+      "over": -109,
+      "under": 109
      },
      "pr": {
-      "mean": 10.41,
+      "mean": 10.39,
       "line": 9.5,
+      "p_over": 0.491,
+      "over": 104,
+      "under": -104
+     },
+     "pa": {
+      "mean": 8.24,
+      "line": 7.5,
+      "p_over": 0.475,
+      "over": 110,
+      "under": -110
+     },
+     "ra": {
+      "mean": 4.89,
+      "line": 4.5,
       "p_over": 0.498,
       "over": 101,
       "under": -101
      },
-     "pa": {
-      "mean": 8.21,
-      "line": 7.5,
-      "p_over": 0.48,
-      "over": 108,
-      "under": -108
-     },
-     "ra": {
-      "mean": 4.87,
-      "line": 4.5,
-      "p_over": 0.489,
-      "over": 105,
-      "under": -105
-     },
      "stl": {
-      "mean": 0.33,
+      "mean": 0.34,
       "line": 0.5,
-      "p_over": 0.275,
-      "over": 264,
-      "under": -264
+      "p_over": 0.276,
+      "over": 263,
+      "under": -263
      },
      "blk": {
-      "mean": 0.41,
+      "mean": 0.43,
       "line": 0.5,
-      "p_over": 0.319,
-      "over": 214,
-      "under": -214
+      "p_over": 0.328,
+      "over": 205,
+      "under": -205
      },
      "tov": {
-      "mean": 0.78,
+      "mean": 0.77,
       "line": 0.5,
-      "p_over": 0.505,
-      "over": -102,
-      "under": 102
+      "p_over": 0.51,
+      "over": -104,
+      "under": 104
      }
     },
     {
@@ -882,11 +882,11 @@
       "under": 112
      },
      "reb": {
-      "mean": 1.71,
+      "mean": 1.74,
       "line": 1.5,
-      "p_over": 0.462,
-      "over": 117,
-      "under": -117
+      "p_over": 0.47,
+      "over": 113,
+      "under": -113
      },
      "ast": {
       "mean": 1.43,
@@ -903,18 +903,18 @@
       "under": -254
      },
      "pra": {
-      "mean": 7.35,
+      "mean": 7.37,
       "line": 6.5,
-      "p_over": 0.468,
-      "over": 113,
-      "under": -113
+      "p_over": 0.472,
+      "over": 112,
+      "under": -112
      },
      "pr": {
-      "mean": 5.91,
+      "mean": 5.94,
       "line": 4.5,
-      "p_over": 0.507,
-      "over": -103,
-      "under": 103
+      "p_over": 0.519,
+      "over": -108,
+      "under": 108
      },
      "pa": {
       "mean": 5.63,
@@ -924,11 +924,11 @@
       "under": -108
      },
      "ra": {
-      "mean": 3.15,
+      "mean": 3.17,
       "line": 2.5,
-      "p_over": 0.537,
-      "over": -116,
-      "under": 116
+      "p_over": 0.535,
+      "over": -115,
+      "under": 115
      },
      "stl": {
       "mean": 0.33,
@@ -1288,8 +1288,8 @@
       "mean": 2.45,
       "line": 2.5,
       "p_over": 0.43,
-      "over": 133,
-      "under": -133
+      "over": 132,
+      "under": -132
      }
     },
     {
@@ -1953,9 +1953,9 @@
      "stl": {
       "mean": 0.54,
       "line": 0.5,
-      "p_over": 0.38,
-      "over": 163,
-      "under": -163
+      "p_over": 0.379,
+      "over": 164,
+      "under": -164
      },
      "blk": {
       "mean": 0.14,
@@ -2403,7 +2403,7 @@
      "blk": {
       "mean": 0.49,
       "line": 0.5,
-      "p_over": 0.369,
+      "p_over": 0.37,
       "over": 171,
       "under": -171
      },
@@ -3005,7 +3005,7 @@
      "tov": {
       "mean": 1.46,
       "line": 1.5,
-      "p_over": 0.412,
+      "p_over": 0.413,
       "over": 142,
       "under": -142
      }
@@ -3119,7 +3119,7 @@
      "ast": {
       "mean": 1.06,
       "line": 0.5,
-      "p_over": 0.603,
+      "p_over": 0.602,
       "over": -152,
       "under": 152
      },
@@ -3538,8 +3538,8 @@
       "mean": 10.07,
       "line": 9.5,
       "p_over": 0.52,
-      "over": -108,
-      "under": 108
+      "over": -109,
+      "under": 109
      },
      "ast": {
       "mean": 3.03,
@@ -3559,8 +3559,8 @@
       "mean": 37.81,
       "line": 37.5,
       "p_over": 0.484,
-      "over": 106,
-      "under": -106
+      "over": 107,
+      "under": -107
      },
      "pr": {
       "mean": 34.78,
@@ -3889,9 +3889,9 @@
       "under": -129
      },
      "fg3m": {
-      "mean": 1.06,
+      "mean": 1.05,
       "line": 0.5,
-      "p_over": 0.625,
+      "p_over": 0.624,
       "over": -166,
       "under": 166
      },
@@ -3938,11 +3938,11 @@
       "under": -400
      },
      "tov": {
-      "mean": 1.58,
+      "mean": 1.57,
       "line": 1.5,
-      "p_over": 0.452,
-      "over": 121,
-      "under": -121
+      "p_over": 0.448,
+      "over": 123,
+      "under": -123
      }
     },
     {
@@ -3962,26 +3962,26 @@
      "reb": {
       "mean": 4.26,
       "line": 3.5,
-      "p_over": 0.584,
-      "over": -141,
-      "under": 141
+      "p_over": 0.582,
+      "over": -139,
+      "under": 139
      },
      "ast": {
-      "mean": 1.9,
+      "mean": 1.89,
       "line": 1.5,
-      "p_over": 0.548,
-      "over": -121,
-      "under": 121
+      "p_over": 0.544,
+      "over": -119,
+      "under": 119
      },
      "fg3m": {
       "mean": 0.67,
       "line": 0.5,
-      "p_over": 0.454,
-      "over": 120,
-      "under": -120
+      "p_over": 0.452,
+      "over": 121,
+      "under": -121
      },
      "pra": {
-      "mean": 14.21,
+      "mean": 14.2,
       "line": 13.5,
       "p_over": 0.487,
       "over": 105,
@@ -3990,44 +3990,44 @@
      "pr": {
       "mean": 12.31,
       "line": 11.5,
-      "p_over": 0.487,
-      "over": 105,
-      "under": -105
+      "p_over": 0.49,
+      "over": 104,
+      "under": -104
      },
      "pa": {
-      "mean": 9.95,
+      "mean": 9.94,
       "line": 8.5,
       "p_over": 0.531,
       "over": -113,
       "under": 113
      },
      "ra": {
-      "mean": 6.16,
+      "mean": 6.15,
       "line": 5.5,
-      "p_over": 0.55,
-      "over": -122,
-      "under": 122
+      "p_over": 0.547,
+      "over": -121,
+      "under": 121
      },
      "stl": {
       "mean": 0.64,
       "line": 0.5,
-      "p_over": 0.452,
-      "over": 121,
-      "under": -121
+      "p_over": 0.459,
+      "over": 118,
+      "under": -118
      },
      "blk": {
-      "mean": 0.12,
+      "mean": 0.13,
       "line": 0.5,
-      "p_over": 0.114,
-      "over": 775,
-      "under": -775
+      "p_over": 0.117,
+      "over": 757,
+      "under": -757
      },
      "tov": {
       "mean": 1.13,
       "line": 0.5,
-      "p_over": 0.648,
-      "over": -184,
-      "under": 184
+      "p_over": 0.645,
+      "over": -181,
+      "under": 181
      }
     },
     {
@@ -4045,74 +4045,74 @@
       "under": -115
      },
      "reb": {
-      "mean": 3.26,
+      "mean": 3.25,
       "line": 2.5,
-      "p_over": 0.581,
-      "over": -138,
-      "under": 138
+      "p_over": 0.577,
+      "over": -136,
+      "under": 136
      },
      "ast": {
-      "mean": 1.34,
+      "mean": 1.35,
       "line": 1.5,
-      "p_over": 0.373,
-      "over": 168,
-      "under": -168
+      "p_over": 0.38,
+      "over": 163,
+      "under": -163
      },
      "fg3m": {
-      "mean": 0.93,
+      "mean": 0.94,
       "line": 0.5,
-      "p_over": 0.532,
-      "over": -114,
-      "under": 114
+      "p_over": 0.531,
+      "over": -113,
+      "under": 113
      },
      "pra": {
       "mean": 10.82,
       "line": 9.5,
-      "p_over": 0.524,
-      "over": -110,
-      "under": 110
+      "p_over": 0.53,
+      "over": -113,
+      "under": 113
      },
      "pr": {
-      "mean": 9.48,
+      "mean": 9.47,
       "line": 8.5,
-      "p_over": 0.5,
-      "over": 100,
-      "under": -100
+      "p_over": 0.497,
+      "over": 101,
+      "under": -101
      },
      "pa": {
-      "mean": 7.56,
+      "mean": 7.57,
       "line": 6.5,
-      "p_over": 0.498,
+      "p_over": 0.497,
       "over": 101,
       "under": -101
      },
      "ra": {
       "mean": 4.6,
       "line": 4.5,
-      "p_over": 0.461,
-      "over": 117,
-      "under": -117
+      "p_over": 0.467,
+      "over": 114,
+      "under": -114
      },
      "stl": {
-      "mean": 0.47,
+      "mean": 0.46,
       "line": 0.5,
-      "p_over": 0.359,
-      "over": 179,
-      "under": -179
+      "p_over": 0.356,
+      "over": 181,
+      "under": -181
      },
      "blk": {
-      "mean": 0.41,
+      "mean": 0.42,
       "line": 0.5,
-      "p_over": 0.316,
-      "over": 217,
-      "under": -217
+      "p_over": 0.321,
+      "over": 211,
+      "under": -211
      },
      "tov": {
-      "mean": 0.83,
+      "mean": 0.84,
       "line": 0.5,
-      "p_over": 0.535,
-      "over": -115,
-      "under": 115
+      "p_over": 0.533,
+      "over": -114,
+      "under": 114
      }
     },
     {
@@ -4130,74 +4130,74 @@
       "under": 101
      },
      "reb": {
-      "mean": 3.41,
+      "mean": 3.4,
       "line": 3.5,
-      "p_over": 0.429,
-      "over": 133,
-      "under": -133
+      "p_over": 0.433,
+      "over": 131,
+      "under": -131
      },
      "ast": {
       "mean": 1.33,
       "line": 1.5,
-      "p_over": 0.369,
-      "over": 171,
-      "under": -171
+      "p_over": 0.371,
+      "over": 170,
+      "under": -170
      },
      "fg3m": {
-      "mean": 0.22,
+      "mean": 0.23,
       "line": 0.5,
-      "p_over": 0.183,
-      "over": 446,
-      "under": -446
+      "p_over": 0.19,
+      "over": 427,
+      "under": -427
      },
      "pra": {
-      "mean": 9.42,
+      "mean": 9.41,
       "line": 8.5,
       "p_over": 0.497,
       "over": 101,
       "under": -101
      },
      "pr": {
-      "mean": 8.1,
+      "mean": 8.09,
       "line": 7.5,
-      "p_over": 0.465,
-      "over": 115,
-      "under": -115
+      "p_over": 0.469,
+      "over": 113,
+      "under": -113
      },
      "pa": {
       "mean": 6.01,
       "line": 4.5,
-      "p_over": 0.543,
-      "over": -119,
-      "under": 119
+      "p_over": 0.539,
+      "over": -117,
+      "under": 117
      },
      "ra": {
-      "mean": 4.74,
+      "mean": 4.73,
       "line": 4.5,
-      "p_over": 0.484,
-      "over": 107,
-      "under": -107
+      "p_over": 0.485,
+      "over": 106,
+      "under": -106
      },
      "stl": {
       "mean": 0.37,
       "line": 0.5,
-      "p_over": 0.295,
-      "over": 239,
-      "under": -239
+      "p_over": 0.296,
+      "over": 238,
+      "under": -238
      },
      "blk": {
-      "mean": 0.41,
+      "mean": 0.42,
       "line": 0.5,
-      "p_over": 0.324,
-      "over": 208,
-      "under": -208
+      "p_over": 0.327,
+      "over": 206,
+      "under": -206
      },
      "tov": {
       "mean": 0.49,
       "line": 0.5,
-      "p_over": 0.376,
-      "over": 166,
-      "under": -166
+      "p_over": 0.374,
+      "over": 168,
+      "under": -168
      }
     },
     {
@@ -4215,74 +4215,74 @@
       "under": -118
      },
      "reb": {
-      "mean": 1.52,
+      "mean": 1.51,
       "line": 1.5,
-      "p_over": 0.423,
-      "over": 136,
-      "under": -136
+      "p_over": 0.417,
+      "over": 140,
+      "under": -140
      },
      "ast": {
-      "mean": 0.84,
+      "mean": 0.83,
       "line": 0.5,
-      "p_over": 0.534,
+      "p_over": 0.535,
       "over": -115,
       "under": 115
      },
      "fg3m": {
       "mean": 0.5,
       "line": 0.5,
-      "p_over": 0.342,
-      "over": 193,
-      "under": -193
+      "p_over": 0.337,
+      "over": 197,
+      "under": -197
      },
      "pra": {
-      "mean": 6.66,
+      "mean": 6.64,
       "line": 5.5,
-      "p_over": 0.51,
-      "over": -104,
-      "under": 104
+      "p_over": 0.508,
+      "over": -103,
+      "under": 103
      },
      "pr": {
-      "mean": 5.82,
+      "mean": 5.81,
       "line": 4.5,
-      "p_over": 0.524,
-      "over": -110,
-      "under": 110
+      "p_over": 0.521,
+      "over": -109,
+      "under": 109
      },
      "pa": {
-      "mean": 5.14,
+      "mean": 5.13,
       "line": 4.5,
       "p_over": 0.452,
       "over": 121,
       "under": -121
      },
      "ra": {
-      "mean": 2.36,
+      "mean": 2.34,
       "line": 2.5,
-      "p_over": 0.406,
-      "over": 147,
-      "under": -147
+      "p_over": 0.401,
+      "over": 150,
+      "under": -150
      },
      "stl": {
       "mean": 0.2,
       "line": 0.5,
-      "p_over": 0.179,
-      "over": 460,
-      "under": -460
+      "p_over": 0.18,
+      "over": 456,
+      "under": -456
      },
      "blk": {
       "mean": 0.12,
       "line": 0.5,
-      "p_over": 0.114,
-      "over": 779,
-      "under": -779
+      "p_over": 0.111,
+      "over": 800,
+      "under": -800
      },
      "tov": {
-      "mean": 0.37,
+      "mean": 0.38,
       "line": 0.5,
-      "p_over": 0.3,
-      "over": 234,
-      "under": -234
+      "p_over": 0.303,
+      "over": 230,
+      "under": -230
      }
     },
     {
@@ -4300,74 +4300,74 @@
       "under": -106
      },
      "reb": {
-      "mean": 1.69,
+      "mean": 1.68,
       "line": 1.5,
-      "p_over": 0.477,
-      "over": 110,
-      "under": -110
+      "p_over": 0.478,
+      "over": 109,
+      "under": -109
      },
      "ast": {
-      "mean": 1.28,
+      "mean": 1.27,
       "line": 1.5,
-      "p_over": 0.351,
-      "over": 185,
-      "under": -185
+      "p_over": 0.353,
+      "over": 183,
+      "under": -183
      },
      "fg3m": {
-      "mean": 0.29,
+      "mean": 0.28,
       "line": 0.5,
-      "p_over": 0.222,
-      "over": 351,
-      "under": -351
+      "p_over": 0.221,
+      "over": 353,
+      "under": -353
      },
      "pra": {
-      "mean": 6.5,
+      "mean": 6.49,
       "line": 5.5,
-      "p_over": 0.494,
-      "over": 102,
-      "under": -102
+      "p_over": 0.505,
+      "over": -102,
+      "under": 102
      },
      "pr": {
-      "mean": 5.22,
+      "mean": 5.21,
       "line": 4.5,
-      "p_over": 0.471,
+      "p_over": 0.472,
       "over": 112,
       "under": -112
      },
      "pa": {
-      "mean": 4.81,
+      "mean": 4.8,
       "line": 3.5,
-      "p_over": 0.529,
+      "p_over": 0.533,
+      "over": -114,
+      "under": 114
+     },
+     "ra": {
+      "mean": 2.96,
+      "line": 2.5,
+      "p_over": 0.528,
       "over": -112,
       "under": 112
      },
-     "ra": {
-      "mean": 2.97,
-      "line": 2.5,
-      "p_over": 0.526,
-      "over": -111,
-      "under": 111
-     },
      "stl": {
-      "mean": 0.58,
+      "mean": 0.59,
       "line": 0.5,
-      "p_over": 0.41,
-      "over": 144,
-      "under": -144
+      "p_over": 0.42,
+      "over": 138,
+      "under": -138
      },
      "blk": {
-      "mean": 0.15,
+      "mean": 0.14,
       "line": 0.5,
-      "p_over": 0.136,
-      "over": 636,
-      "under": -636
+      "p_over": 0.133,
+      "over": 654,
+      "under": -654
      },
      "tov": {
-      "mean": 0.46,
+      "mean": 0.45,
       "line": 0.5,
-      "p_over": 0.354,
-      "over": 182,
-      "under": -182
+      "p_over": 0.352,
+      "over": 184,
+      "under": -184
      }
     },
     {
@@ -4385,74 +4385,74 @@
       "under": 114
      },
      "reb": {
-      "mean": 2.02,
+      "mean": 1.98,
       "line": 1.5,
-      "p_over": 0.546,
-      "over": -120,
-      "under": 120
+      "p_over": 0.548,
+      "over": -121,
+      "under": 121
      },
      "ast": {
-      "mean": 0.61,
+      "mean": 0.62,
       "line": 0.5,
-      "p_over": 0.429,
-      "over": 133,
-      "under": -133
+      "p_over": 0.437,
+      "over": 129,
+      "under": -129
      },
      "fg3m": {
-      "mean": 0.18,
+      "mean": 0.19,
       "line": 0.5,
-      "p_over": 0.151,
-      "over": 564,
-      "under": -564
+      "p_over": 0.155,
+      "over": 544,
+      "under": -544
      },
      "pra": {
-      "mean": 5.4,
+      "mean": 5.38,
       "line": 4.5,
-      "p_over": 0.491,
-      "over": 104,
-      "under": -104
+      "p_over": 0.495,
+      "over": 102,
+      "under": -102
      },
      "pr": {
-      "mean": 4.79,
+      "mean": 4.76,
       "line": 3.5,
-      "p_over": 0.534,
-      "over": -114,
-      "under": 114
+      "p_over": 0.535,
+      "over": -115,
+      "under": 115
      },
      "pa": {
-      "mean": 3.38,
+      "mean": 3.4,
       "line": 2.5,
-      "p_over": 0.481,
-      "over": 108,
-      "under": -108
+      "p_over": 0.485,
+      "over": 106,
+      "under": -106
      },
      "ra": {
-      "mean": 2.62,
+      "mean": 2.6,
       "line": 2.5,
-      "p_over": 0.449,
-      "over": 123,
-      "under": -123
+      "p_over": 0.45,
+      "over": 122,
+      "under": -122
      },
      "stl": {
       "mean": 0.23,
       "line": 0.5,
-      "p_over": 0.2,
-      "over": 401,
-      "under": -401
+      "p_over": 0.197,
+      "over": 406,
+      "under": -406
      },
      "blk": {
-      "mean": 0.21,
+      "mean": 0.2,
       "line": 0.5,
-      "p_over": 0.186,
-      "over": 438,
-      "under": -438
+      "p_over": 0.174,
+      "over": 474,
+      "under": -474
      },
      "tov": {
-      "mean": 0.51,
+      "mean": 0.54,
       "line": 0.5,
-      "p_over": 0.381,
-      "over": 162,
-      "under": -162
+      "p_over": 0.392,
+      "over": 155,
+      "under": -155
      }
     },
     {
@@ -4470,74 +4470,74 @@
       "under": -119
      },
      "reb": {
-      "mean": 1.08,
+      "mean": 1.05,
       "line": 0.5,
-      "p_over": 0.592,
-      "over": -145,
-      "under": 145
+      "p_over": 0.579,
+      "over": -137,
+      "under": 137
      },
      "ast": {
       "mean": 0.65,
       "line": 0.5,
-      "p_over": 0.431,
-      "over": 132,
-      "under": -132
+      "p_over": 0.448,
+      "over": 123,
+      "under": -123
      },
      "fg3m": {
-      "mean": 0.23,
+      "mean": 0.22,
       "line": 0.5,
-      "p_over": 0.169,
-      "over": 493,
-      "under": -493
+      "p_over": 0.166,
+      "over": 502,
+      "under": -502
      },
      "pra": {
-      "mean": 4.12,
+      "mean": 4.1,
       "line": 3.5,
-      "p_over": 0.453,
-      "over": 121,
-      "under": -121
+      "p_over": 0.445,
+      "over": 125,
+      "under": -125
      },
      "pr": {
-      "mean": 3.48,
+      "mean": 3.45,
       "line": 2.5,
-      "p_over": 0.486,
-      "over": 106,
-      "under": -106
+      "p_over": 0.489,
+      "over": 104,
+      "under": -104
      },
      "pa": {
       "mean": 3.05,
       "line": 1.5,
-      "p_over": 0.568,
-      "over": -132,
-      "under": 132
+      "p_over": 0.571,
+      "over": -133,
+      "under": 133
      },
      "ra": {
-      "mean": 1.72,
+      "mean": 1.7,
       "line": 1.5,
-      "p_over": 0.455,
-      "over": 120,
-      "under": -120
+      "p_over": 0.449,
+      "over": 123,
+      "under": -123
      },
      "stl": {
       "mean": 0.23,
       "line": 0.5,
-      "p_over": 0.197,
-      "over": 407,
-      "under": -407
+      "p_over": 0.194,
+      "over": 415,
+      "under": -415
      },
      "blk": {
-      "mean": 0.11,
+      "mean": 0.1,
       "line": 0.5,
-      "p_over": 0.102,
-      "over": 882,
-      "under": -882
+      "p_over": 0.096,
+      "over": 945,
+      "under": -945
      },
      "tov": {
-      "mean": 0.29,
+      "mean": 0.27,
       "line": 0.5,
-      "p_over": 0.241,
-      "over": 315,
-      "under": -315
+      "p_over": 0.225,
+      "over": 344,
+      "under": -344
      }
     }
    ]
@@ -4582,9 +4582,9 @@
      "ast": {
       "mean": 5.41,
       "line": 5.5,
-      "p_over": 0.443,
-      "over": 126,
-      "under": -126
+      "p_over": 0.444,
+      "over": 125,
+      "under": -125
      },
      "fg3m": {
       "mean": 2.21,
@@ -4688,9 +4688,9 @@
      "pr": {
       "mean": 19.07,
       "line": 18.5,
-      "p_over": 0.485,
-      "over": 106,
-      "under": -106
+      "p_over": 0.484,
+      "over": 107,
+      "under": -107
      },
      "pa": {
       "mean": 17.9,
@@ -4702,9 +4702,9 @@
      "ra": {
       "mean": 7.2,
       "line": 6.5,
-      "p_over": 0.561,
-      "over": -128,
-      "under": 128
+      "p_over": 0.563,
+      "over": -129,
+      "under": 129
      },
      "stl": {
       "mean": 1.4,
@@ -4752,7 +4752,7 @@
      "ast": {
       "mean": 3.52,
       "line": 3.5,
-      "p_over": 0.46,
+      "p_over": 0.461,
       "over": 117,
       "under": -117
      },
@@ -4936,14 +4936,14 @@
      "pra": {
       "mean": 19.17,
       "line": 18.5,
-      "p_over": 0.493,
+      "p_over": 0.492,
       "over": 103,
       "under": -103
      },
      "pr": {
       "mean": 17.36,
       "line": 16.5,
-      "p_over": 0.501,
+      "p_over": 0.5,
       "over": -100,
       "under": 100
      },
@@ -5595,9 +5595,9 @@
      "reb": {
       "mean": 1.17,
       "line": 0.5,
-      "p_over": 0.644,
-      "over": -181,
-      "under": 181
+      "p_over": 0.643,
+      "over": -180,
+      "under": 180
      },
      "ast": {
       "mean": 1.28,
@@ -5851,8 +5851,8 @@
       "mean": 4.06,
       "line": 3.5,
       "p_over": 0.564,
-      "over": -129,
-      "under": 129
+      "over": -130,
+      "under": 130
      },
      "ast": {
       "mean": 4.35,
@@ -5893,8 +5893,8 @@
       "mean": 8.41,
       "line": 8.5,
       "p_over": 0.458,
-      "over": 118,
-      "under": -118
+      "over": 119,
+      "under": -119
      },
      "stl": {
       "mean": 0.95,
@@ -6205,8 +6205,8 @@
       "mean": 2.44,
       "line": 2.5,
       "p_over": 0.425,
-      "over": 136,
-      "under": -136
+      "over": 135,
+      "under": -135
      },
      "pra": {
       "mean": 19.88,
@@ -6868,7 +6868,7 @@
     "total": 225.5,
     "ml_home": -152,
     "ml_away": 152,
-    "p_home": 0.604
+    "p_home": 0.603
    },
    "players": [
     {
@@ -6879,81 +6879,81 @@
      "minutes": 29.5,
      "play_prob": 1.0,
      "pts": {
-      "mean": 14.92,
-      "line": 13.5,
-      "p_over": 0.525,
-      "over": -111,
-      "under": 111
-     },
-     "reb": {
-      "mean": 6.6,
-      "line": 6.5,
+      "mean": 15.01,
+      "line": 14.5,
       "p_over": 0.479,
       "over": 109,
       "under": -109
      },
+     "reb": {
+      "mean": 6.63,
+      "line": 6.5,
+      "p_over": 0.478,
+      "over": 109,
+      "under": -109
+     },
      "ast": {
-      "mean": 3.04,
+      "mean": 3.05,
       "line": 2.5,
-      "p_over": 0.563,
-      "over": -129,
-      "under": 129
+      "p_over": 0.572,
+      "over": -134,
+      "under": 134
      },
      "fg3m": {
-      "mean": 1.79,
+      "mean": 1.81,
       "line": 1.5,
-      "p_over": 0.506,
-      "over": -102,
-      "under": 102
+      "p_over": 0.52,
+      "over": -108,
+      "under": 108
      },
      "pra": {
-      "mean": 24.56,
+      "mean": 24.69,
       "line": 23.5,
-      "p_over": 0.509,
-      "over": -104,
-      "under": 104
+      "p_over": 0.527,
+      "over": -111,
+      "under": 111
      },
      "pr": {
-      "mean": 21.52,
+      "mean": 21.64,
       "line": 20.5,
-      "p_over": 0.504,
-      "over": -101,
-      "under": 101
+      "p_over": 0.52,
+      "over": -108,
+      "under": 108
      },
      "pa": {
-      "mean": 17.96,
+      "mean": 18.06,
       "line": 17.5,
-      "p_over": 0.475,
-      "over": 111,
-      "under": -111
+      "p_over": 0.489,
+      "over": 104,
+      "under": -104
      },
      "ra": {
-      "mean": 9.64,
+      "mean": 9.68,
       "line": 9.5,
-      "p_over": 0.48,
-      "over": 108,
-      "under": -108
+      "p_over": 0.49,
+      "over": 104,
+      "under": -104
      },
      "stl": {
       "mean": 1.17,
       "line": 0.5,
-      "p_over": 0.66,
+      "p_over": 0.661,
       "over": -195,
       "under": 195
      },
      "blk": {
       "mean": 0.59,
       "line": 0.5,
-      "p_over": 0.43,
+      "p_over": 0.429,
       "over": 133,
       "under": -133
      },
      "tov": {
       "mean": 1.92,
       "line": 1.5,
-      "p_over": 0.549,
-      "over": -122,
-      "under": 122
+      "p_over": 0.548,
+      "over": -121,
+      "under": 121
      }
     },
     {
@@ -6964,56 +6964,56 @@
      "minutes": 27.7,
      "play_prob": 1.0,
      "pts": {
-      "mean": 17.92,
+      "mean": 17.94,
       "line": 17.5,
-      "p_over": 0.475,
-      "over": 111,
-      "under": -111
+      "p_over": 0.479,
+      "over": 109,
+      "under": -109
      },
      "reb": {
-      "mean": 3.57,
+      "mean": 3.56,
       "line": 3.5,
-      "p_over": 0.471,
-      "over": 112,
-      "under": -112
+      "p_over": 0.469,
+      "over": 113,
+      "under": -113
      },
      "ast": {
-      "mean": 4.22,
-      "line": 4.5,
-      "p_over": 0.414,
-      "over": 141,
-      "under": -141
+      "mean": 4.21,
+      "line": 3.5,
+      "p_over": 0.586,
+      "over": -142,
+      "under": 142
      },
      "fg3m": {
-      "mean": 2.02,
+      "mean": 2.04,
       "line": 1.5,
-      "p_over": 0.562,
-      "over": -128,
-      "under": 128
+      "p_over": 0.571,
+      "over": -133,
+      "under": 133
      },
      "pra": {
       "mean": 25.71,
       "line": 24.5,
-      "p_over": 0.522,
+      "p_over": 0.521,
       "over": -109,
       "under": 109
      },
      "pr": {
-      "mean": 21.49,
+      "mean": 21.51,
       "line": 20.5,
-      "p_over": 0.508,
-      "over": -103,
-      "under": 103
+      "p_over": 0.51,
+      "over": -104,
+      "under": 104
      },
      "pa": {
-      "mean": 22.14,
+      "mean": 22.15,
       "line": 21.5,
-      "p_over": 0.49,
-      "over": 104,
-      "under": -104
+      "p_over": 0.492,
+      "over": 103,
+      "under": -103
      },
      "ra": {
-      "mean": 7.79,
+      "mean": 7.77,
       "line": 7.5,
       "p_over": 0.501,
       "over": -100,
@@ -7022,23 +7022,23 @@
      "stl": {
       "mean": 1.13,
       "line": 0.5,
-      "p_over": 0.644,
-      "over": -181,
-      "under": 181
+      "p_over": 0.648,
+      "over": -184,
+      "under": 184
      },
      "blk": {
       "mean": 0.29,
       "line": 0.5,
-      "p_over": 0.246,
-      "over": 306,
-      "under": -306
+      "p_over": 0.249,
+      "over": 301,
+      "under": -301
      },
      "tov": {
-      "mean": 2.17,
+      "mean": 2.16,
       "line": 1.5,
-      "p_over": 0.612,
-      "over": -157,
-      "under": 157
+      "p_over": 0.608,
+      "over": -155,
+      "under": 155
      }
     },
     {
@@ -7049,67 +7049,67 @@
      "minutes": 26.9,
      "play_prob": 1.0,
      "pts": {
-      "mean": 12.23,
+      "mean": 12.21,
       "line": 11.5,
-      "p_over": 0.486,
-      "over": 106,
-      "under": -106
+      "p_over": 0.483,
+      "over": 107,
+      "under": -107
      },
      "reb": {
-      "mean": 3.46,
+      "mean": 3.49,
       "line": 3.5,
-      "p_over": 0.446,
-      "over": 124,
-      "under": -124
+      "p_over": 0.455,
+      "over": 120,
+      "under": -120
      },
      "ast": {
-      "mean": 5.1,
+      "mean": 5.12,
       "line": 4.5,
-      "p_over": 0.555,
-      "over": -125,
-      "under": 125
+      "p_over": 0.561,
+      "over": -128,
+      "under": 128
      },
      "fg3m": {
-      "mean": 1.67,
+      "mean": 1.68,
       "line": 1.5,
-      "p_over": 0.473,
-      "over": 112,
-      "under": -112
+      "p_over": 0.479,
+      "over": 109,
+      "under": -109
      },
      "pra": {
-      "mean": 20.8,
+      "mean": 20.82,
       "line": 20.5,
-      "p_over": 0.472,
-      "over": 112,
-      "under": -112
+      "p_over": 0.473,
+      "over": 111,
+      "under": -111
      },
      "pr": {
       "mean": 15.7,
       "line": 14.5,
-      "p_over": 0.519,
-      "over": -108,
-      "under": 108
+      "p_over": 0.522,
+      "over": -109,
+      "under": 109
      },
      "pa": {
-      "mean": 17.33,
+      "mean": 17.32,
       "line": 16.5,
-      "p_over": 0.499,
-      "over": 100,
-      "under": -100
+      "p_over": 0.498,
+      "over": 101,
+      "under": -101
      },
      "ra": {
-      "mean": 8.56,
+      "mean": 8.61,
       "line": 8.5,
-      "p_over": 0.475,
-      "over": 111,
-      "under": -111
+      "p_over": 0.484,
+      "over": 106,
+      "under": -106
      },
      "stl": {
-      "mean": 0.9,
+      "mean": 0.91,
       "line": 0.5,
-      "p_over": 0.57,
-      "over": -133,
-      "under": 133
+      "p_over": 0.575,
+      "over": -135,
+      "under": 135
      },
      "blk": {
       "mean": 0.3,
@@ -7119,11 +7119,11 @@
       "under": -289
      },
      "tov": {
-      "mean": 1.52,
+      "mean": 1.54,
       "line": 1.5,
-      "p_over": 0.437,
-      "over": 129,
-      "under": -129
+      "p_over": 0.442,
+      "over": 126,
+      "under": -126
      }
     },
     {
@@ -7134,65 +7134,65 @@
      "minutes": 25.8,
      "play_prob": 1.0,
      "pts": {
-      "mean": 7.62,
+      "mean": 7.64,
       "line": 6.5,
       "p_over": 0.504,
-      "over": -102,
-      "under": 102
+      "over": -101,
+      "under": 101
      },
      "reb": {
-      "mean": 3.79,
+      "mean": 3.75,
       "line": 3.5,
-      "p_over": 0.495,
-      "over": 102,
-      "under": -102
+      "p_over": 0.482,
+      "over": 107,
+      "under": -107
      },
      "ast": {
-      "mean": 1.97,
+      "mean": 1.95,
       "line": 1.5,
-      "p_over": 0.547,
-      "over": -121,
-      "under": 121
+      "p_over": 0.551,
+      "over": -123,
+      "under": 123
      },
      "fg3m": {
-      "mean": 0.68,
+      "mean": 0.67,
       "line": 0.5,
-      "p_over": 0.455,
-      "over": 120,
-      "under": -120
+      "p_over": 0.448,
+      "over": 123,
+      "under": -123
      },
      "pra": {
-      "mean": 13.38,
+      "mean": 13.35,
       "line": 12.5,
-      "p_over": 0.501,
-      "over": -100,
-      "under": 100
+      "p_over": 0.498,
+      "over": 101,
+      "under": -101
      },
      "pr": {
-      "mean": 11.41,
+      "mean": 11.39,
       "line": 10.5,
-      "p_over": 0.496,
-      "over": 102,
-      "under": -102
+      "p_over": 0.499,
+      "over": 100,
+      "under": -100
      },
      "pa": {
       "mean": 9.59,
       "line": 8.5,
-      "p_over": 0.505,
-      "over": -102,
-      "under": 102
+      "p_over": 0.503,
+      "over": -101,
+      "under": 101
      },
      "ra": {
-      "mean": 5.76,
+      "mean": 5.7,
       "line": 5.5,
-      "p_over": 0.488,
-      "over": 105,
-      "under": -105
+      "p_over": 0.476,
+      "over": 110,
+      "under": -110
      },
      "stl": {
       "mean": 1.23,
       "line": 0.5,
-      "p_over": 0.656,
+      "p_over": 0.657,
       "over": -191,
       "under": 191
      },
@@ -7200,15 +7200,15 @@
       "mean": 0.55,
       "line": 0.5,
       "p_over": 0.401,
-      "over": 149,
-      "under": -149
+      "over": 150,
+      "under": -150
      },
      "tov": {
       "mean": 0.89,
       "line": 0.5,
-      "p_over": 0.555,
-      "over": -125,
-      "under": 125
+      "p_over": 0.557,
+      "over": -126,
+      "under": 126
      }
     },
     {
@@ -7219,14 +7219,14 @@
      "minutes": 25.1,
      "play_prob": 1.0,
      "pts": {
-      "mean": 10.76,
+      "mean": 10.74,
       "line": 9.5,
-      "p_over": 0.521,
-      "over": -109,
-      "under": 109
+      "p_over": 0.518,
+      "over": -107,
+      "under": 107
      },
      "reb": {
-      "mean": 3.12,
+      "mean": 3.14,
       "line": 2.5,
       "p_over": 0.586,
       "over": -142,
@@ -7235,16 +7235,16 @@
      "ast": {
       "mean": 1.45,
       "line": 1.5,
-      "p_over": 0.418,
-      "over": 139,
-      "under": -139
+      "p_over": 0.429,
+      "over": 133,
+      "under": -133
      },
      "fg3m": {
       "mean": 1.51,
       "line": 1.5,
-      "p_over": 0.425,
-      "over": 135,
-      "under": -135
+      "p_over": 0.43,
+      "over": 132,
+      "under": -132
      },
      "pra": {
       "mean": 15.33,
@@ -7256,44 +7256,44 @@
      "pr": {
       "mean": 13.88,
       "line": 13.5,
-      "p_over": 0.47,
+      "p_over": 0.469,
       "over": 113,
       "under": -113
      },
      "pa": {
-      "mean": 12.2,
+      "mean": 12.19,
       "line": 11.5,
-      "p_over": 0.486,
-      "over": 106,
-      "under": -106
+      "p_over": 0.483,
+      "over": 107,
+      "under": -107
      },
      "ra": {
-      "mean": 4.57,
+      "mean": 4.59,
       "line": 4.5,
-      "p_over": 0.467,
-      "over": 114,
-      "under": -114
+      "p_over": 0.481,
+      "over": 108,
+      "under": -108
      },
      "stl": {
       "mean": 0.76,
       "line": 0.5,
-      "p_over": 0.517,
-      "over": -107,
-      "under": 107
+      "p_over": 0.519,
+      "over": -108,
+      "under": 108
      },
      "blk": {
       "mean": 0.29,
       "line": 0.5,
-      "p_over": 0.244,
-      "over": 309,
-      "under": -309
+      "p_over": 0.247,
+      "over": 304,
+      "under": -304
      },
      "tov": {
       "mean": 0.77,
       "line": 0.5,
-      "p_over": 0.525,
-      "over": -111,
-      "under": 111
+      "p_over": 0.52,
+      "over": -108,
+      "under": 108
      }
     },
     {
@@ -7304,81 +7304,81 @@
      "minutes": 22.6,
      "play_prob": 1.0,
      "pts": {
-      "mean": 9.5,
+      "mean": 9.51,
       "line": 8.5,
-      "p_over": 0.502,
-      "over": -101,
-      "under": 101
+      "p_over": 0.507,
+      "over": -103,
+      "under": 103
      },
      "reb": {
-      "mean": 4.17,
+      "mean": 4.15,
       "line": 3.5,
-      "p_over": 0.581,
-      "over": -139,
-      "under": 139
+      "p_over": 0.567,
+      "over": -131,
+      "under": 131
      },
      "ast": {
-      "mean": 1.28,
+      "mean": 1.27,
       "line": 1.5,
-      "p_over": 0.361,
-      "over": 177,
-      "under": -177
+      "p_over": 0.36,
+      "over": 178,
+      "under": -178
      },
      "fg3m": {
-      "mean": 1.13,
+      "mean": 1.14,
       "line": 0.5,
-      "p_over": 0.644,
-      "over": -181,
-      "under": 181
+      "p_over": 0.645,
+      "over": -182,
+      "under": 182
      },
      "pra": {
       "mean": 14.94,
       "line": 14.5,
-      "p_over": 0.478,
-      "over": 109,
-      "under": -109
+      "p_over": 0.472,
+      "over": 112,
+      "under": -112
      },
      "pr": {
       "mean": 13.67,
       "line": 12.5,
-      "p_over": 0.525,
-      "over": -111,
-      "under": 111
+      "p_over": 0.52,
+      "over": -108,
+      "under": 108
      },
      "pa": {
-      "mean": 10.78,
+      "mean": 10.79,
       "line": 9.5,
-      "p_over": 0.526,
-      "over": -111,
-      "under": 111
+      "p_over": 0.53,
+      "over": -113,
+      "under": 113
      },
      "ra": {
-      "mean": 5.45,
+      "mean": 5.43,
       "line": 5.5,
-      "p_over": 0.46,
-      "over": 117,
-      "under": -117
+      "p_over": 0.447,
+      "over": 124,
+      "under": -124
      },
      "stl": {
-      "mean": 0.93,
+      "mean": 0.92,
       "line": 0.5,
-      "p_over": 0.571,
-      "over": -133,
-      "under": 133
+      "p_over": 0.577,
+      "over": -136,
+      "under": 136
      },
      "blk": {
-      "mean": 0.5,
+      "mean": 0.51,
       "line": 0.5,
-      "p_over": 0.382,
-      "over": 162,
-      "under": -162
+      "p_over": 0.387,
+      "over": 158,
+      "under": -158
      },
      "tov": {
-      "mean": 1.11,
+      "mean": 1.12,
       "line": 0.5,
-      "p_over": 0.652,
-      "over": -187,
-      "under": 187
+      "p_over": 0.656,
+      "over": -190,
+      "under": 190
      }
     },
     {
@@ -7389,81 +7389,81 @@
      "minutes": 18.9,
      "play_prob": 1.0,
      "pts": {
-      "mean": 8.62,
+      "mean": 8.57,
       "line": 7.5,
-      "p_over": 0.51,
-      "over": -104,
-      "under": 104
-     },
-     "reb": {
-      "mean": 3.67,
-      "line": 3.5,
-      "p_over": 0.485,
-      "over": 106,
-      "under": -106
-     },
-     "ast": {
-      "mean": 0.95,
-      "line": 0.5,
-      "p_over": 0.607,
-      "over": -154,
-      "under": 154
-     },
-     "fg3m": {
-      "mean": 0.69,
-      "line": 0.5,
-      "p_over": 0.471,
-      "over": 112,
-      "under": -112
-     },
-     "pra": {
-      "mean": 13.24,
-      "line": 12.5,
-      "p_over": 0.488,
-      "over": 105,
-      "under": -105
-     },
-     "pr": {
-      "mean": 12.29,
-      "line": 11.5,
-      "p_over": 0.494,
-      "over": 103,
-      "under": -103
-     },
-     "pa": {
-      "mean": 9.57,
-      "line": 8.5,
-      "p_over": 0.506,
-      "over": -103,
-      "under": 103
-     },
-     "ra": {
-      "mean": 4.62,
-      "line": 4.5,
-      "p_over": 0.481,
-      "over": 108,
-      "under": -108
-     },
-     "stl": {
-      "mean": 0.33,
-      "line": 0.5,
-      "p_over": 0.28,
-      "over": 257,
-      "under": -257
-     },
-     "blk": {
-      "mean": 0.78,
-      "line": 0.5,
       "p_over": 0.512,
       "over": -105,
       "under": 105
      },
+     "reb": {
+      "mean": 3.69,
+      "line": 3.5,
+      "p_over": 0.49,
+      "over": 104,
+      "under": -104
+     },
+     "ast": {
+      "mean": 0.96,
+      "line": 0.5,
+      "p_over": 0.605,
+      "over": -153,
+      "under": 153
+     },
+     "fg3m": {
+      "mean": 0.7,
+      "line": 0.5,
+      "p_over": 0.475,
+      "over": 111,
+      "under": -111
+     },
+     "pra": {
+      "mean": 13.21,
+      "line": 12.5,
+      "p_over": 0.492,
+      "over": 103,
+      "under": -103
+     },
+     "pr": {
+      "mean": 12.26,
+      "line": 11.5,
+      "p_over": 0.495,
+      "over": 102,
+      "under": -102
+     },
+     "pa": {
+      "mean": 9.53,
+      "line": 8.5,
+      "p_over": 0.509,
+      "over": -104,
+      "under": 104
+     },
+     "ra": {
+      "mean": 4.64,
+      "line": 4.5,
+      "p_over": 0.482,
+      "over": 107,
+      "under": -107
+     },
+     "stl": {
+      "mean": 0.33,
+      "line": 0.5,
+      "p_over": 0.276,
+      "over": 262,
+      "under": -262
+     },
+     "blk": {
+      "mean": 0.78,
+      "line": 0.5,
+      "p_over": 0.519,
+      "over": -108,
+      "under": 108
+     },
      "tov": {
       "mean": 1.03,
       "line": 0.5,
-      "p_over": 0.621,
-      "over": -164,
-      "under": 164
+      "p_over": 0.619,
+      "over": -162,
+      "under": 162
      }
     },
     {
@@ -7474,74 +7474,74 @@
      "minutes": 18.5,
      "play_prob": 1.0,
      "pts": {
-      "mean": 8.11,
+      "mean": 8.12,
       "line": 7.5,
-      "p_over": 0.466,
-      "over": 114,
-      "under": -114
+      "p_over": 0.468,
+      "over": 113,
+      "under": -113
      },
      "reb": {
-      "mean": 5.43,
+      "mean": 5.41,
       "line": 5.5,
-      "p_over": 0.451,
-      "over": 122,
-      "under": -122
+      "p_over": 0.437,
+      "over": 129,
+      "under": -129
      },
      "ast": {
-      "mean": 1.09,
+      "mean": 1.08,
       "line": 0.5,
-      "p_over": 0.635,
-      "over": -174,
-      "under": 174
+      "p_over": 0.633,
+      "over": -173,
+      "under": 173
      },
      "fg3m": {
       "mean": 0.3,
       "line": 0.5,
-      "p_over": 0.245,
-      "over": 308,
-      "under": -308
+      "p_over": 0.246,
+      "over": 307,
+      "under": -307
      },
      "pra": {
-      "mean": 14.63,
+      "mean": 14.61,
       "line": 13.5,
-      "p_over": 0.517,
-      "over": -107,
-      "under": 107
+      "p_over": 0.514,
+      "over": -106,
+      "under": 106
      },
      "pr": {
-      "mean": 13.55,
+      "mean": 13.53,
       "line": 12.5,
-      "p_over": 0.509,
-      "over": -104,
-      "under": 104
+      "p_over": 0.513,
+      "over": -105,
+      "under": 105
      },
      "pa": {
       "mean": 9.2,
       "line": 8.5,
-      "p_over": 0.474,
-      "over": 111,
-      "under": -111
+      "p_over": 0.478,
+      "over": 109,
+      "under": -109
      },
      "ra": {
-      "mean": 6.52,
+      "mean": 6.49,
       "line": 6.5,
-      "p_over": 0.464,
-      "over": 115,
-      "under": -115
+      "p_over": 0.453,
+      "over": 121,
+      "under": -121
      },
      "stl": {
       "mean": 0.42,
       "line": 0.5,
-      "p_over": 0.332,
-      "over": 201,
-      "under": -201
+      "p_over": 0.328,
+      "over": 205,
+      "under": -205
      },
      "blk": {
-      "mean": 0.84,
+      "mean": 0.83,
       "line": 0.5,
-      "p_over": 0.534,
-      "over": -114,
-      "under": 114
+      "p_over": 0.531,
+      "over": -113,
+      "under": 113
      },
      "tov": {
       "mean": 1.2,
@@ -7559,81 +7559,81 @@
      "minutes": 18.3,
      "play_prob": 1.0,
      "pts": {
-      "mean": 7.82,
+      "mean": 7.72,
       "line": 6.5,
-      "p_over": 0.525,
-      "over": -111,
-      "under": 111
-     },
-     "reb": {
-      "mean": 2.88,
-      "line": 2.5,
-      "p_over": 0.522,
-      "over": -109,
-      "under": 109
-     },
-     "ast": {
-      "mean": 2.81,
-      "line": 2.5,
-      "p_over": 0.511,
-      "over": -105,
-      "under": 105
-     },
-     "fg3m": {
-      "mean": 0.95,
-      "line": 0.5,
-      "p_over": 0.573,
-      "over": -134,
-      "under": 134
-     },
-     "pra": {
-      "mean": 13.51,
-      "line": 12.5,
-      "p_over": 0.505,
-      "over": -102,
-      "under": 102
-     },
-     "pr": {
-      "mean": 10.7,
-      "line": 9.5,
-      "p_over": 0.521,
-      "over": -109,
-      "under": 109
-     },
-     "pa": {
-      "mean": 10.63,
-      "line": 9.5,
       "p_over": 0.512,
       "over": -105,
       "under": 105
      },
+     "reb": {
+      "mean": 2.89,
+      "line": 2.5,
+      "p_over": 0.526,
+      "over": -111,
+      "under": 111
+     },
+     "ast": {
+      "mean": 2.81,
+      "line": 2.5,
+      "p_over": 0.512,
+      "over": -105,
+      "under": 105
+     },
+     "fg3m": {
+      "mean": 0.94,
+      "line": 0.5,
+      "p_over": 0.568,
+      "over": -131,
+      "under": 131
+     },
+     "pra": {
+      "mean": 13.42,
+      "line": 12.5,
+      "p_over": 0.503,
+      "over": -101,
+      "under": 101
+     },
+     "pr": {
+      "mean": 10.61,
+      "line": 9.5,
+      "p_over": 0.511,
+      "over": -104,
+      "under": 104
+     },
+     "pa": {
+      "mean": 10.53,
+      "line": 9.5,
+      "p_over": 0.505,
+      "over": -102,
+      "under": 102
+     },
      "ra": {
-      "mean": 5.69,
+      "mean": 5.7,
       "line": 5.5,
-      "p_over": 0.483,
+      "p_over": 0.482,
       "over": 107,
       "under": -107
      },
      "stl": {
       "mean": 0.75,
       "line": 0.5,
-      "p_over": 0.506,
-      "over": -102,
-      "under": 102
+      "p_over": 0.502,
+      "over": -101,
+      "under": 101
      },
      "blk": {
       "mean": 0.2,
       "line": 0.5,
-      "p_over": 0.178,
-      "over": 460,
-      "under": -460
+      "p_over": 0.175,
+      "over": 472,
+      "under": -472
      },
      "tov": {
-      "mean": 1.12,
+      "mean": 1.11,
       "line": 0.5,
-      "p_over": 0.644,
-      "over": -181,
-      "under": 181
+      "p_over": 0.645,
+      "over": -182,
+      "under": 182
      }
     },
     {
@@ -7644,81 +7644,81 @@
      "minutes": 16.0,
      "play_prob": 0.8,
      "pts": {
-      "mean": 7.29,
+      "mean": 7.36,
       "line": 6.5,
-      "p_over": 0.472,
-      "over": 112,
-      "under": -112
+      "p_over": 0.485,
+      "over": 106,
+      "under": -106
      },
      "reb": {
-      "mean": 2.84,
+      "mean": 2.85,
       "line": 2.5,
-      "p_over": 0.509,
-      "over": -104,
-      "under": 104
+      "p_over": 0.508,
+      "over": -103,
+      "under": 103
      },
      "ast": {
-      "mean": 0.87,
+      "mean": 0.88,
       "line": 0.5,
-      "p_over": 0.557,
-      "over": -126,
-      "under": 126
+      "p_over": 0.563,
+      "over": -129,
+      "under": 129
      },
      "fg3m": {
-      "mean": 0.68,
+      "mean": 0.71,
       "line": 0.5,
-      "p_over": 0.456,
-      "over": 119,
-      "under": -119
+      "p_over": 0.462,
+      "over": 116,
+      "under": -116
      },
      "pra": {
-      "mean": 11.0,
+      "mean": 11.09,
       "line": 10.5,
-      "p_over": 0.471,
-      "over": 112,
-      "under": -112
-     },
-     "pr": {
-      "mean": 10.13,
-      "line": 9.5,
-      "p_over": 0.477,
+      "p_over": 0.479,
       "over": 109,
       "under": -109
      },
+     "pr": {
+      "mean": 10.21,
+      "line": 9.5,
+      "p_over": 0.484,
+      "over": 106,
+      "under": -106
+     },
      "pa": {
-      "mean": 8.15,
+      "mean": 8.24,
       "line": 7.5,
-      "p_over": 0.47,
-      "over": 113,
-      "under": -113
+      "p_over": 0.482,
+      "over": 107,
+      "under": -107
      },
      "ra": {
-      "mean": 3.71,
+      "mean": 3.72,
       "line": 3.5,
       "p_over": 0.485,
       "over": 106,
       "under": -106
      },
      "stl": {
-      "mean": 0.58,
+      "mean": 0.59,
       "line": 0.5,
       "p_over": 0.419,
-      "over": 138,
-      "under": -138
+      "over": 139,
+      "under": -139
      },
      "blk": {
       "mean": 0.19,
       "line": 0.5,
-      "p_over": 0.171,
-      "over": 486,
-      "under": -486
+      "p_over": 0.168,
+      "over": 496,
+      "under": -496
      },
      "tov": {
-      "mean": 0.73,
+      "mean": 0.71,
       "line": 0.5,
-      "p_over": 0.494,
-      "over": 102,
-      "under": -102
+      "p_over": 0.491,
+      "over": 104,
+      "under": -104
      }
     },
     {
@@ -7729,79 +7729,79 @@
      "minutes": 13.6,
      "play_prob": 0.8,
      "pts": {
-      "mean": 3.74,
+      "mean": 3.76,
       "line": 2.5,
-      "p_over": 0.517,
-      "over": -107,
-      "under": 107
+      "p_over": 0.515,
+      "over": -106,
+      "under": 106
      },
      "reb": {
       "mean": 1.94,
       "line": 1.5,
-      "p_over": 0.527,
-      "over": -111,
-      "under": 111
+      "p_over": 0.528,
+      "over": -112,
+      "under": 112
      },
      "ast": {
-      "mean": 1.43,
+      "mean": 1.46,
       "line": 1.5,
-      "p_over": 0.395,
-      "over": 153,
-      "under": -153
+      "p_over": 0.403,
+      "over": 148,
+      "under": -148
      },
      "fg3m": {
-      "mean": 0.29,
+      "mean": 0.3,
       "line": 0.5,
-      "p_over": 0.228,
-      "over": 338,
-      "under": -338
+      "p_over": 0.233,
+      "over": 329,
+      "under": -329
      },
      "pra": {
-      "mean": 7.11,
+      "mean": 7.16,
       "line": 6.5,
-      "p_over": 0.477,
-      "over": 110,
-      "under": -110
+      "p_over": 0.474,
+      "over": 111,
+      "under": -111
      },
      "pr": {
-      "mean": 5.68,
+      "mean": 5.71,
       "line": 4.5,
-      "p_over": 0.524,
-      "over": -110,
-      "under": 110
+      "p_over": 0.519,
+      "over": -108,
+      "under": 108
      },
      "pa": {
-      "mean": 5.18,
+      "mean": 5.22,
       "line": 4.5,
-      "p_over": 0.466,
-      "over": 114,
-      "under": -114
+      "p_over": 0.472,
+      "over": 112,
+      "under": -112
      },
      "ra": {
-      "mean": 3.37,
-      "line": 2.5,
-      "p_over": 0.577,
-      "over": -136,
-      "under": 136
+      "mean": 3.4,
+      "line": 3.5,
+      "p_over": 0.417,
+      "over": 140,
+      "under": -140
      },
      "stl": {
-      "mean": 0.7,
+      "mean": 0.69,
       "line": 0.5,
-      "p_over": 0.462,
-      "over": 116,
-      "under": -116
+      "p_over": 0.461,
+      "over": 117,
+      "under": -117
      },
      "blk": {
       "mean": 0.27,
       "line": 0.5,
-      "p_over": 0.227,
-      "over": 340,
-      "under": -340
+      "p_over": 0.229,
+      "over": 338,
+      "under": -338
      },
      "tov": {
       "mean": 0.84,
       "line": 0.5,
-      "p_over": 0.522,
+      "p_over": 0.521,
       "over": -109,
       "under": 109
      }
@@ -7814,81 +7814,81 @@
      "minutes": 11.3,
      "play_prob": 1.0,
      "pts": {
-      "mean": 4.12,
+      "mean": 4.07,
       "line": 2.5,
-      "p_over": 0.545,
-      "over": -120,
-      "under": 120
-     },
-     "reb": {
-      "mean": 2.52,
-      "line": 2.5,
-      "p_over": 0.422,
-      "over": 137,
-      "under": -137
-     },
-     "ast": {
-      "mean": 0.93,
-      "line": 0.5,
-      "p_over": 0.547,
-      "over": -121,
-      "under": 121
-     },
-     "fg3m": {
-      "mean": 0.33,
-      "line": 0.5,
-      "p_over": 0.25,
-      "over": 300,
-      "under": -300
-     },
-     "pra": {
-      "mean": 7.57,
-      "line": 6.5,
-      "p_over": 0.498,
-      "over": 101,
-      "under": -101
-     },
-     "pr": {
-      "mean": 6.64,
-      "line": 5.5,
-      "p_over": 0.503,
-      "over": -101,
-      "under": 101
-     },
-     "pa": {
-      "mean": 5.05,
-      "line": 3.5,
       "p_over": 0.537,
       "over": -116,
       "under": 116
      },
-     "ra": {
-      "mean": 3.45,
+     "reb": {
+      "mean": 2.49,
       "line": 2.5,
-      "p_over": 0.569,
-      "over": -132,
-      "under": 132
+      "p_over": 0.42,
+      "over": 138,
+      "under": -138
+     },
+     "ast": {
+      "mean": 0.93,
+      "line": 0.5,
+      "p_over": 0.55,
+      "over": -122,
+      "under": 122
+     },
+     "fg3m": {
+      "mean": 0.31,
+      "line": 0.5,
+      "p_over": 0.239,
+      "over": 318,
+      "under": -318
+     },
+     "pra": {
+      "mean": 7.49,
+      "line": 6.5,
+      "p_over": 0.489,
+      "over": 104,
+      "under": -104
+     },
+     "pr": {
+      "mean": 6.56,
+      "line": 5.5,
+      "p_over": 0.494,
+      "over": 103,
+      "under": -103
+     },
+     "pa": {
+      "mean": 5.0,
+      "line": 3.5,
+      "p_over": 0.529,
+      "over": -112,
+      "under": 112
+     },
+     "ra": {
+      "mean": 3.42,
+      "line": 2.5,
+      "p_over": 0.571,
+      "over": -133,
+      "under": 133
      },
      "stl": {
       "mean": 0.52,
       "line": 0.5,
-      "p_over": 0.374,
-      "over": 167,
-      "under": -167
+      "p_over": 0.377,
+      "over": 165,
+      "under": -165
      },
      "blk": {
-      "mean": 0.29,
+      "mean": 0.3,
       "line": 0.5,
-      "p_over": 0.241,
-      "over": 316,
-      "under": -316
+      "p_over": 0.248,
+      "over": 304,
+      "under": -304
      },
      "tov": {
-      "mean": 0.84,
+      "mean": 0.83,
       "line": 0.5,
-      "p_over": 0.511,
-      "over": -104,
-      "under": 104
+      "p_over": 0.499,
+      "over": 101,
+      "under": -101
      }
     },
     {
@@ -7899,74 +7899,74 @@
      "minutes": 9.7,
      "play_prob": 0.4,
      "pts": {
-      "mean": 3.8,
+      "mean": 3.76,
       "line": 2.5,
-      "p_over": 0.524,
-      "over": -110,
-      "under": 110
+      "p_over": 0.514,
+      "over": -106,
+      "under": 106
      },
      "reb": {
-      "mean": 1.95,
+      "mean": 1.98,
       "line": 1.5,
-      "p_over": 0.529,
-      "over": -112,
-      "under": 112
+      "p_over": 0.534,
+      "over": -115,
+      "under": 115
      },
      "ast": {
-      "mean": 0.68,
+      "mean": 0.69,
       "line": 0.5,
       "p_over": 0.471,
       "over": 112,
       "under": -112
      },
      "fg3m": {
-      "mean": 0.38,
+      "mean": 0.37,
       "line": 0.5,
-      "p_over": 0.277,
-      "over": 261,
-      "under": -261
+      "p_over": 0.273,
+      "over": 266,
+      "under": -266
      },
      "pra": {
       "mean": 6.43,
       "line": 5.5,
-      "p_over": 0.488,
-      "over": 105,
-      "under": -105
+      "p_over": 0.493,
+      "over": 103,
+      "under": -103
      },
      "pr": {
-      "mean": 5.75,
+      "mean": 5.74,
       "line": 4.5,
-      "p_over": 0.52,
-      "over": -108,
-      "under": 108
+      "p_over": 0.522,
+      "over": -109,
+      "under": 109
      },
      "pa": {
-      "mean": 4.48,
+      "mean": 4.45,
       "line": 3.5,
-      "p_over": 0.488,
+      "p_over": 0.487,
       "over": 105,
       "under": -105
      },
      "ra": {
-      "mean": 2.63,
+      "mean": 2.66,
       "line": 2.5,
-      "p_over": 0.461,
-      "over": 117,
-      "under": -117
+      "p_over": 0.46,
+      "over": 118,
+      "under": -118
      },
      "stl": {
-      "mean": 0.28,
+      "mean": 0.25,
       "line": 0.5,
-      "p_over": 0.232,
-      "over": 331,
-      "under": -331
+      "p_over": 0.215,
+      "over": 366,
+      "under": -366
      },
      "blk": {
       "mean": 0.21,
       "line": 0.5,
-      "p_over": 0.188,
-      "over": 432,
-      "under": -432
+      "p_over": 0.185,
+      "over": 441,
+      "under": -441
      },
      "tov": {
       "mean": 0.49,
@@ -8161,9 +8161,9 @@
       "under": 109
      },
      "reb": {
-      "mean": 11.48,
+      "mean": 11.49,
       "line": 11.5,
-      "p_over": 0.462,
+      "p_over": 0.463,
       "over": 116,
       "under": -116
      },
@@ -8212,7 +8212,7 @@
      "stl": {
       "mean": 0.72,
       "line": 0.5,
-      "p_over": 0.493,
+      "p_over": 0.492,
       "over": 103,
       "under": -103
      },
@@ -8262,9 +8262,9 @@
      "fg3m": {
       "mean": 2.22,
       "line": 1.5,
-      "p_over": 0.611,
-      "over": -157,
-      "under": 157
+      "p_over": 0.616,
+      "over": -160,
+      "under": 160
      },
      "pra": {
       "mean": 24.81,
@@ -8311,9 +8311,9 @@
      "tov": {
       "mean": 2.49,
       "line": 2.5,
-      "p_over": 0.441,
-      "over": 127,
-      "under": -127
+      "p_over": 0.436,
+      "over": 130,
+      "under": -130
      }
     },
     {
@@ -8333,72 +8333,72 @@
      "reb": {
       "mean": 3.64,
       "line": 3.5,
-      "p_over": 0.48,
-      "over": 108,
-      "under": -108
+      "p_over": 0.477,
+      "over": 110,
+      "under": -110
      },
      "ast": {
-      "mean": 2.71,
+      "mean": 2.7,
       "line": 2.5,
-      "p_over": 0.49,
-      "over": 104,
-      "under": -104
+      "p_over": 0.494,
+      "over": 102,
+      "under": -102
      },
      "fg3m": {
       "mean": 1.74,
       "line": 1.5,
-      "p_over": 0.491,
-      "over": 104,
-      "under": -104
+      "p_over": 0.487,
+      "over": 105,
+      "under": -105
      },
      "pra": {
-      "mean": 21.1,
+      "mean": 21.09,
       "line": 20.5,
-      "p_over": 0.483,
+      "p_over": 0.484,
       "over": 107,
       "under": -107
      },
      "pr": {
-      "mean": 18.39,
+      "mean": 18.38,
       "line": 17.5,
-      "p_over": 0.501,
-      "over": -100,
-      "under": 100
-     },
-     "pa": {
-      "mean": 17.46,
-      "line": 16.5,
       "p_over": 0.502,
       "over": -101,
       "under": 101
      },
+     "pa": {
+      "mean": 17.45,
+      "line": 16.5,
+      "p_over": 0.504,
+      "over": -101,
+      "under": 101
+     },
      "ra": {
-      "mean": 6.36,
+      "mean": 6.34,
       "line": 6.5,
-      "p_over": 0.447,
-      "over": 124,
-      "under": -124
+      "p_over": 0.444,
+      "over": 125,
+      "under": -125
      },
      "stl": {
-      "mean": 0.96,
+      "mean": 0.95,
       "line": 0.5,
-      "p_over": 0.588,
+      "p_over": 0.586,
       "over": -142,
       "under": 142
      },
      "blk": {
       "mean": 0.54,
       "line": 0.5,
-      "p_over": 0.401,
+      "p_over": 0.402,
       "over": 149,
       "under": -149
      },
      "tov": {
       "mean": 2.0,
       "line": 1.5,
-      "p_over": 0.563,
-      "over": -129,
-      "under": 129
+      "p_over": 0.557,
+      "over": -126,
+      "under": 126
      }
     },
     {
@@ -8416,74 +8416,74 @@
       "under": -105
      },
      "reb": {
-      "mean": 4.42,
+      "mean": 4.44,
       "line": 4.5,
       "p_over": 0.448,
       "over": 123,
       "under": -123
      },
      "ast": {
-      "mean": 2.33,
+      "mean": 2.34,
       "line": 2.5,
-      "p_over": 0.407,
-      "over": 145,
-      "under": -145
+      "p_over": 0.409,
+      "over": 144,
+      "under": -144
      },
      "fg3m": {
-      "mean": 1.27,
+      "mean": 1.28,
       "line": 1.5,
       "p_over": 0.353,
       "over": 183,
       "under": -183
      },
      "pra": {
-      "mean": 17.07,
+      "mean": 17.09,
       "line": 16.5,
-      "p_over": 0.483,
+      "p_over": 0.484,
       "over": 107,
       "under": -107
      },
      "pr": {
-      "mean": 14.74,
+      "mean": 14.75,
       "line": 13.5,
-      "p_over": 0.517,
-      "over": -107,
-      "under": 107
+      "p_over": 0.524,
+      "over": -110,
+      "under": 110
      },
      "pa": {
       "mean": 12.65,
       "line": 11.5,
-      "p_over": 0.52,
-      "over": -108,
-      "under": 108
+      "p_over": 0.515,
+      "over": -106,
+      "under": 106
      },
      "ra": {
-      "mean": 6.75,
+      "mean": 6.78,
       "line": 6.5,
-      "p_over": 0.498,
-      "over": 101,
-      "under": -101
+      "p_over": 0.503,
+      "over": -101,
+      "under": 101
      },
      "stl": {
-      "mean": 0.97,
+      "mean": 0.96,
       "line": 0.5,
-      "p_over": 0.601,
-      "over": -150,
-      "under": 150
+      "p_over": 0.594,
+      "over": -146,
+      "under": 146
      },
      "blk": {
       "mean": 0.6,
       "line": 0.5,
-      "p_over": 0.433,
-      "over": 131,
-      "under": -131
+      "p_over": 0.435,
+      "over": 130,
+      "under": -130
      },
      "tov": {
       "mean": 1.04,
       "line": 0.5,
-      "p_over": 0.623,
-      "over": -165,
-      "under": 165
+      "p_over": 0.627,
+      "over": -168,
+      "under": 168
      }
     },
     {
@@ -8501,74 +8501,74 @@
       "under": 100
      },
      "reb": {
-      "mean": 3.33,
+      "mean": 3.32,
       "line": 3.5,
       "p_over": 0.42,
       "over": 138,
       "under": -138
      },
      "ast": {
-      "mean": 5.93,
+      "mean": 5.96,
       "line": 5.5,
-      "p_over": 0.523,
-      "over": -110,
-      "under": 110
+      "p_over": 0.525,
+      "over": -111,
+      "under": 111
      },
      "fg3m": {
-      "mean": 1.17,
-      "line": 0.5,
-      "p_over": 0.656,
-      "over": -191,
-      "under": 191
+      "mean": 1.21,
+      "line": 1.5,
+      "p_over": 0.338,
+      "over": 196,
+      "under": -196
      },
      "pra": {
-      "mean": 25.71,
+      "mean": 25.73,
       "line": 24.5,
-      "p_over": 0.523,
-      "over": -110,
-      "under": 110
+      "p_over": 0.52,
+      "over": -108,
+      "under": 108
      },
      "pr": {
-      "mean": 19.78,
+      "mean": 19.77,
       "line": 18.5,
-      "p_over": 0.521,
-      "over": -109,
-      "under": 109
+      "p_over": 0.52,
+      "over": -108,
+      "under": 108
      },
      "pa": {
-      "mean": 22.38,
+      "mean": 22.41,
       "line": 21.5,
       "p_over": 0.506,
-      "over": -102,
-      "under": 102
+      "over": -103,
+      "under": 103
      },
      "ra": {
-      "mean": 9.25,
+      "mean": 9.27,
       "line": 8.5,
-      "p_over": 0.548,
-      "over": -121,
-      "under": 121
+      "p_over": 0.553,
+      "over": -124,
+      "under": 124
      },
      "stl": {
       "mean": 0.86,
       "line": 0.5,
-      "p_over": 0.555,
-      "over": -125,
-      "under": 125
+      "p_over": 0.553,
+      "over": -124,
+      "under": 124
      },
      "blk": {
-      "mean": 0.46,
+      "mean": 0.47,
       "line": 0.5,
-      "p_over": 0.354,
-      "over": 182,
-      "under": -182
+      "p_over": 0.365,
+      "over": 174,
+      "under": -174
      },
      "tov": {
-      "mean": 2.75,
+      "mean": 2.74,
       "line": 2.5,
-      "p_over": 0.498,
-      "over": 101,
-      "under": -101
+      "p_over": 0.495,
+      "over": 102,
+      "under": -102
      }
     },
     {
@@ -8593,67 +8593,67 @@
       "under": 127
      },
      "ast": {
-      "mean": 1.15,
+      "mean": 1.14,
       "line": 0.5,
-      "p_over": 0.622,
-      "over": -165,
-      "under": 165
+      "p_over": 0.613,
+      "over": -158,
+      "under": 158
      },
      "fg3m": {
-      "mean": 0.8,
+      "mean": 0.79,
       "line": 0.5,
-      "p_over": 0.459,
-      "over": 118,
-      "under": -118
+      "p_over": 0.454,
+      "over": 120,
+      "under": -120
      },
      "pra": {
-      "mean": 8.96,
+      "mean": 8.95,
       "line": 7.5,
-      "p_over": 0.515,
-      "over": -106,
-      "under": 106
+      "p_over": 0.513,
+      "over": -105,
+      "under": 105
      },
      "pr": {
       "mean": 7.81,
       "line": 6.5,
-      "p_over": 0.503,
+      "p_over": 0.501,
+      "over": -100,
+      "under": 100
+     },
+     "pa": {
+      "mean": 6.81,
+      "line": 5.5,
+      "p_over": 0.501,
       "over": -101,
       "under": 101
      },
-     "pa": {
-      "mean": 6.82,
-      "line": 5.5,
-      "p_over": 0.507,
-      "over": -103,
-      "under": 103
-     },
      "ra": {
-      "mean": 3.29,
+      "mean": 3.28,
       "line": 2.5,
-      "p_over": 0.56,
-      "over": -127,
-      "under": 127
+      "p_over": 0.555,
+      "over": -125,
+      "under": 125
      },
      "stl": {
       "mean": 0.46,
       "line": 0.5,
-      "p_over": 0.342,
-      "over": 193,
-      "under": -193
+      "p_over": 0.346,
+      "over": 189,
+      "under": -189
      },
      "blk": {
       "mean": 0.31,
       "line": 0.5,
-      "p_over": 0.247,
-      "over": 305,
-      "under": -305
+      "p_over": 0.251,
+      "over": 298,
+      "under": -298
      },
      "tov": {
-      "mean": 0.64,
+      "mean": 0.66,
       "line": 0.5,
-      "p_over": 0.44,
-      "over": 127,
-      "under": -127
+      "p_over": 0.445,
+      "over": 125,
+      "under": -125
      }
     },
     {
@@ -8673,72 +8673,72 @@
      "reb": {
       "mean": 1.95,
       "line": 1.5,
-      "p_over": 0.522,
-      "over": -109,
-      "under": 109
+      "p_over": 0.53,
+      "over": -113,
+      "under": 113
      },
      "ast": {
       "mean": 0.78,
       "line": 0.5,
-      "p_over": 0.507,
-      "over": -103,
-      "under": 103
+      "p_over": 0.505,
+      "over": -102,
+      "under": 102
      },
      "fg3m": {
       "mean": 0.53,
       "line": 0.5,
-      "p_over": 0.342,
-      "over": 193,
-      "under": -193
+      "p_over": 0.345,
+      "over": 190,
+      "under": -190
      },
      "pra": {
-      "mean": 7.18,
+      "mean": 7.17,
       "line": 6.5,
-      "p_over": 0.462,
-      "over": 116,
-      "under": -116
+      "p_over": 0.464,
+      "over": 115,
+      "under": -115
      },
      "pr": {
       "mean": 6.4,
       "line": 5.5,
-      "p_over": 0.477,
-      "over": 110,
-      "under": -110
+      "p_over": 0.48,
+      "over": 108,
+      "under": -108
      },
      "pa": {
-      "mean": 5.23,
+      "mean": 5.22,
       "line": 3.5,
-      "p_over": 0.544,
-      "over": -119,
-      "under": 119
+      "p_over": 0.55,
+      "over": -122,
+      "under": 122
      },
      "ra": {
       "mean": 2.73,
       "line": 2.5,
-      "p_over": 0.476,
-      "over": 110,
-      "under": -110
+      "p_over": 0.474,
+      "over": 111,
+      "under": -111
      },
      "stl": {
-      "mean": 0.48,
+      "mean": 0.47,
       "line": 0.5,
-      "p_over": 0.359,
-      "over": 179,
-      "under": -179
+      "p_over": 0.354,
+      "over": 183,
+      "under": -183
      },
      "blk": {
       "mean": 0.19,
       "line": 0.5,
-      "p_over": 0.165,
-      "over": 506,
-      "under": -506
+      "p_over": 0.167,
+      "over": 498,
+      "under": -498
      },
      "tov": {
-      "mean": 0.56,
+      "mean": 0.55,
       "line": 0.5,
-      "p_over": 0.403,
-      "over": 148,
-      "under": -148
+      "p_over": 0.4,
+      "over": 150,
+      "under": -150
      }
     },
     {
@@ -8756,74 +8756,74 @@
       "under": -113
      },
      "reb": {
-      "mean": 2.94,
+      "mean": 2.95,
       "line": 2.5,
-      "p_over": 0.507,
-      "over": -103,
-      "under": 103
+      "p_over": 0.515,
+      "over": -106,
+      "under": 106
      },
      "ast": {
-      "mean": 0.91,
+      "mean": 0.9,
       "line": 0.5,
-      "p_over": 0.556,
-      "over": -125,
-      "under": 125
+      "p_over": 0.557,
+      "over": -126,
+      "under": 126
      },
      "fg3m": {
-      "mean": 0.59,
+      "mean": 0.58,
       "line": 0.5,
-      "p_over": 0.384,
-      "over": 161,
-      "under": -161
+      "p_over": 0.388,
+      "over": 157,
+      "under": -157
      },
      "pra": {
       "mean": 9.2,
       "line": 8.5,
-      "p_over": 0.477,
-      "over": 110,
-      "under": -110
+      "p_over": 0.481,
+      "over": 108,
+      "under": -108
      },
      "pr": {
-      "mean": 8.29,
+      "mean": 8.31,
       "line": 7.5,
       "p_over": 0.484,
       "over": 107,
       "under": -107
      },
      "pa": {
-      "mean": 6.26,
+      "mean": 6.25,
       "line": 5.5,
-      "p_over": 0.468,
-      "over": 114,
-      "under": -114
+      "p_over": 0.469,
+      "over": 113,
+      "under": -113
      },
      "ra": {
-      "mean": 3.84,
+      "mean": 3.85,
       "line": 3.5,
-      "p_over": 0.484,
-      "over": 107,
-      "under": -107
+      "p_over": 0.491,
+      "over": 104,
+      "under": -104
      },
      "stl": {
       "mean": 0.32,
       "line": 0.5,
-      "p_over": 0.262,
-      "over": 282,
-      "under": -282
+      "p_over": 0.261,
+      "over": 283,
+      "under": -283
      },
      "blk": {
       "mean": 0.26,
       "line": 0.5,
-      "p_over": 0.214,
-      "over": 368,
-      "under": -368
+      "p_over": 0.218,
+      "over": 359,
+      "under": -359
      },
      "tov": {
       "mean": 0.6,
       "line": 0.5,
-      "p_over": 0.421,
-      "over": 138,
-      "under": -138
+      "p_over": 0.426,
+      "over": 134,
+      "under": -134
      }
     },
     {
@@ -8841,74 +8841,74 @@
       "under": -109
      },
      "reb": {
-      "mean": 1.87,
+      "mean": 1.9,
       "line": 1.5,
-      "p_over": 0.521,
-      "over": -109,
-      "under": 109
+      "p_over": 0.519,
+      "over": -108,
+      "under": 108
      },
      "ast": {
       "mean": 0.56,
       "line": 0.5,
-      "p_over": 0.407,
-      "over": 146,
-      "under": -146
+      "p_over": 0.415,
+      "over": 141,
+      "under": -141
      },
      "fg3m": {
       "mean": 0.27,
       "line": 0.5,
-      "p_over": 0.217,
-      "over": 360,
-      "under": -360
+      "p_over": 0.216,
+      "over": 362,
+      "under": -362
      },
      "pra": {
-      "mean": 5.85,
+      "mean": 5.88,
       "line": 4.5,
-      "p_over": 0.551,
-      "over": -123,
-      "under": 123
+      "p_over": 0.547,
+      "over": -121,
+      "under": 121
      },
      "pr": {
-      "mean": 5.29,
+      "mean": 5.31,
       "line": 4.5,
-      "p_over": 0.484,
-      "over": 106,
-      "under": -106
+      "p_over": 0.488,
+      "over": 105,
+      "under": -105
      },
      "pa": {
-      "mean": 3.97,
+      "mean": 3.98,
       "line": 2.5,
-      "p_over": 0.557,
+      "p_over": 0.558,
       "over": -126,
       "under": 126
      },
      "ra": {
-      "mean": 2.43,
+      "mean": 2.46,
       "line": 2.5,
-      "p_over": 0.417,
-      "over": 140,
-      "under": -140
+      "p_over": 0.425,
+      "over": 135,
+      "under": -135
      },
      "stl": {
-      "mean": 0.18,
+      "mean": 0.17,
       "line": 0.5,
-      "p_over": 0.159,
-      "over": 529,
-      "under": -529
+      "p_over": 0.156,
+      "over": 541,
+      "under": -541
      },
      "blk": {
       "mean": 0.38,
       "line": 0.5,
-      "p_over": 0.296,
-      "over": 238,
-      "under": -238
+      "p_over": 0.303,
+      "over": 230,
+      "under": -230
      },
      "tov": {
-      "mean": 0.42,
+      "mean": 0.41,
       "line": 0.5,
-      "p_over": 0.329,
-      "over": 204,
-      "under": -204
+      "p_over": 0.326,
+      "over": 207,
+      "under": -207
      }
     },
     {
@@ -8926,74 +8926,74 @@
       "under": -104
      },
      "reb": {
-      "mean": 1.63,
+      "mean": 1.66,
       "line": 1.5,
-      "p_over": 0.427,
-      "over": 134,
-      "under": -134
+      "p_over": 0.431,
+      "over": 132,
+      "under": -132
      },
      "ast": {
-      "mean": 0.84,
+      "mean": 0.85,
       "line": 0.5,
-      "p_over": 0.501,
-      "over": -100,
-      "under": 100
+      "p_over": 0.515,
+      "over": -106,
+      "under": 106
      },
      "fg3m": {
-      "mean": 0.36,
+      "mean": 0.37,
       "line": 0.5,
-      "p_over": 0.256,
-      "over": 290,
-      "under": -290
+      "p_over": 0.258,
+      "over": 287,
+      "under": -287
      },
      "pra": {
-      "mean": 6.19,
+      "mean": 6.23,
       "line": 4.5,
-      "p_over": 0.524,
-      "over": -110,
-      "under": 110
+      "p_over": 0.536,
+      "over": -116,
+      "under": 116
      },
      "pr": {
-      "mean": 5.34,
+      "mean": 5.38,
       "line": 4.5,
-      "p_over": 0.464,
-      "over": 116,
-      "under": -116
+      "p_over": 0.468,
+      "over": 114,
+      "under": -114
      },
      "pa": {
-      "mean": 4.56,
+      "mean": 4.57,
       "line": 3.5,
-      "p_over": 0.478,
-      "over": 109,
-      "under": -109
+      "p_over": 0.488,
+      "over": 105,
+      "under": -105
      },
      "ra": {
-      "mean": 2.47,
-      "line": 1.5,
-      "p_over": 0.576,
-      "over": -136,
-      "under": 136
+      "mean": 2.51,
+      "line": 2.5,
+      "p_over": 0.421,
+      "over": 137,
+      "under": -137
      },
      "stl": {
       "mean": 0.31,
       "line": 0.5,
-      "p_over": 0.252,
-      "over": 297,
-      "under": -297
+      "p_over": 0.241,
+      "over": 316,
+      "under": -316
      },
      "blk": {
-      "mean": 0.15,
+      "mean": 0.16,
       "line": 0.5,
-      "p_over": 0.132,
-      "over": 658,
-      "under": -658
+      "p_over": 0.139,
+      "over": 617,
+      "under": -617
      },
      "tov": {
-      "mean": 0.38,
+      "mean": 0.36,
       "line": 0.5,
-      "p_over": 0.291,
-      "over": 243,
-      "under": -243
+      "p_over": 0.276,
+      "over": 263,
+      "under": -263
      }
     }
    ]
